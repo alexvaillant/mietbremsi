@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Mietbremsi",
+  "version": "0.0.1",
+  "description": "Rent control checker",
+  "action": {
+    "default_popup": "popup/index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.immobilienscout24.de/*"],
+      "js": ["content/content.js"]
+    }
+  ]
+}
