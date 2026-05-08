@@ -2,6 +2,8 @@
   "name": "mietbremsi",
   "version": "0.0.0",
   "private": true,
+  "description": "Rent control checker for German cities",
+  "license": "AGPL-3.0-or-later",
   "type": "module",
   "scripts": {
     "dev": "vite",
