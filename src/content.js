@@ -25,7 +25,18 @@ function run() {
   const button = createButton();
   if (injectButton(section, button)) {
     button.addEventListener('click', () => {
-      chrome.runtime.sendMessage({ type: 'OPEN_POPUP' });
+      button.disabled = true;
+      button.textContent = 'Wir rechnen...';
+      button.style.opacity = '0.65';
+      button.style.cursor = 'default';
+
+      chrome.runtime.sendMessage({ type: 'OPEN_POPUP' }).catch(() => {
+        button.disabled = false;
+        button.textContent = 'Mietbremse prüfen';
+        button.style.opacity = '1';
+        button.style.cursor = 'pointer';
+      });
+
       parse(document);
     });
   }
