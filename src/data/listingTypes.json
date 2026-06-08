@@ -1,0 +1,23 @@
+{
+  "Wohnung mieten": true,
+  "Haus mieten": true,
+  "Zimmer mieten": true,
+  "WGs": true,
+  "Wohnung kaufen": false,
+  "Eigentumswohnung": false,
+  "Haus kaufen": false,
+  "Neubau": false,
+  "Grundstück kaufen": false,
+  "Garage/Stellplatz mieten": false,
+  "Garage/Stellplatz kaufen": false,
+  "Gewerbe mieten": false,
+  "Gewerbe kaufen": false,
+  "Büro & Praxisfläche mieten": false,
+  "Büro & Praxisfläche kaufen": false,
+  "Halle/Lager/Produktion mieten": false,
+  "Einzelhandelsfläche mieten": false,
+  "Gastronomie/Hotel mieten": false,
+  "Ferienwohnung/-haus mieten": false,
+  "Ferienimmobilien kaufen": false,
+  "Tauschwohnung": false
+}

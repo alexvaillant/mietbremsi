@@ -6,10 +6,13 @@
   "action": {
     "default_popup": "popup/index.html"
   },
+  "background": {
+    "service_worker": "background.js"
+  },
   "content_scripts": [
     {
       "matches": ["*://*.immobilienscout24.de/*"],
-      "js": ["content/content.js"]
+      "js": ["content.js"]
     }
   ]
 }
